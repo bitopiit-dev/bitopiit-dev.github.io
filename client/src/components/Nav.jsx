@@ -11,7 +11,7 @@ const LINKS = [
   ['contact', 'Contact'],
 ];
 
-export default function Nav({ name }) {
+export default function Nav({ name, recruiterMode, onToggleRecruiter }) {
   const [open, setOpen] = useState(false);
   const [active, setActive] = useState('');
 
@@ -43,6 +43,14 @@ export default function Nav({ name }) {
               {label}
             </a>
           ))}
+          <button
+            type="button"
+            className={`recruiter-toggle${recruiterMode ? ' on' : ''}`}
+            aria-pressed={recruiterMode}
+            onClick={() => { onToggleRecruiter(); setOpen(false); }}
+          >
+            Recruiter mode
+          </button>
         </nav>
       </div>
     </header>
