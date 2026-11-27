@@ -17,16 +17,39 @@
     "I design and run enterprise networks (LAN, WAN, VPN, Cisco routing and switching), lead ISMS assessments and vulnerability management, and administer Windows and Linux servers, VMware and Hyper-V, Microsoft 365 and Active Directory. I also own the IT budget, vendor relationships and procurement, and the factory systems production depends on: CCTV, RFID, face recognition, access control and IP-PABX."
   ],
   "facts": [
-    { "value": "12+", "label": "years in enterprise IT" },
-    { "value": "4", "label": "departments trained on ERP" },
-    { "value": "0", "label": "downtime during large-scale company events" },
-    { "value": "5", "label": "employers since 2013" },
-    { "value": "4", "label": "certifications since 2025" }
+    {
+      "value": "12+",
+      "label": "years in enterprise IT"
+    },
+    {
+      "value": "4",
+      "label": "departments trained on ERP"
+    },
+    {
+      "value": "0",
+      "label": "downtime during large-scale company events"
+    },
+    {
+      "value": "5",
+      "label": "employers since 2013"
+    },
+    {
+      "value": "4",
+      "label": "certifications since 2025"
+    }
   ],
   "strengths": [
-    "ERP administration", "IT infrastructure strategy", "Network architecture", "Cybersecurity & ISMS",
-    "Cisco routing & switching", "Disaster recovery & BCP", "VMware / Hyper-V", "Microsoft 365 & AD",
-    "Budget & vendor management", "Team leadership & training", "Applied AI (Gemini, IBM)"
+    "ERP administration",
+    "IT infrastructure strategy",
+    "Network architecture",
+    "Cybersecurity & ISMS",
+    "Cisco routing & switching",
+    "Disaster recovery & BCP",
+    "VMware / Hyper-V",
+    "Microsoft 365 & AD",
+    "Budget & vendor management",
+    "Team leadership & training",
+    "Applied AI (Gemini, IBM)"
   ],
   "experience": [
     {
@@ -144,7 +167,11 @@
         "Introduced SOPs to improve ticket handling and reporting discipline."
       ],
       "outcome": "Reduced manual work and operational delays while improving ERP adoption and management reporting accuracy.",
-      "tags": ["ERP", "Change management", "Reporting"]
+      "tags": [
+        "ERP",
+        "Change management",
+        "Reporting"
+      ]
     },
     {
       "title": "Multi-site infrastructure and security",
@@ -156,7 +183,11 @@
         "Integrated Microsoft 365, Exchange and Active Directory for communication and access control."
       ],
       "outcome": "Strengthened secure, scalable IT operations across manufacturing locations.",
-      "tags": ["Networking", "ISMS", "Microsoft 365"]
+      "tags": [
+        "Networking",
+        "ISMS",
+        "Microsoft 365"
+      ]
     },
     {
       "title": "Factory systems continuity",
@@ -168,46 +199,281 @@
         "Maintained backups, monitoring and preventive maintenance for continuity."
       ],
       "outcome": "Kept IT and systems at zero downtime during large-scale company events and operations.",
-      "tags": ["Business continuity", "Factory systems", "Infrastructure"]
+      "tags": [
+        "Business continuity",
+        "Factory systems",
+        "Infrastructure"
+      ]
     }
   ],
   "skills": [
-    { "group": "Operating systems", "items": ["Windows Server 2008–2022", "Windows 7–11", "Ubuntu", "CentOS", "macOS"] },
-    { "group": "Networking", "items": ["Cisco IOS", "LAN / WAN / Wi-Fi / VPN", "OSPF", "RIP", "BGP", "DHCP / DNS", "IP-PABX"] },
-    { "group": "Security", "items": ["Firewalls", "IDS / IPS", "ISMS assessment", "Vulnerability analysis", "Access control", "CCTV", "RFID", "Face recognition"] },
-    { "group": "Servers & cloud", "items": ["Active Directory", "Exchange", "File / Print / Web servers", "Microsoft 365", "Teams", "SharePoint", "OneDrive"] },
-    { "group": "Virtualisation", "items": ["VMware vSphere", "Microsoft Hyper-V", "Virtual networking"] },
-    { "group": "ERP & MIS", "items": ["ERP administration", "MIS reporting", "Payroll integration", "Business intelligence"] },
-    { "group": "AI & generative AI", "items": ["AI fundamentals", "Google Gemini", "Generative AI", "Prompt engineering"] },
-    { "group": "Hardware", "items": ["Cisco switches / routers", "Barcode & network printers", "POS & handheld scanners", "Plotter & cutter", "Avery Dennison conveyor", "Polycom", "UPS / IPS"] }
+    {
+      "group": "Operating systems",
+      "items": [
+        "Windows Server 2008–2022",
+        "Windows 7–11",
+        "Ubuntu",
+        "CentOS",
+        "macOS"
+      ]
+    },
+    {
+      "group": "Networking",
+      "items": [
+        "Cisco IOS",
+        "LAN / WAN / Wi-Fi / VPN",
+        "OSPF",
+        "RIP",
+        "BGP",
+        "DHCP / DNS",
+        "IP-PABX"
+      ]
+    },
+    {
+      "group": "Security",
+      "items": [
+        "Firewalls",
+        "IDS / IPS",
+        "ISMS assessment",
+        "Vulnerability analysis",
+        "Access control",
+        "CCTV",
+        "RFID",
+        "Face recognition"
+      ]
+    },
+    {
+      "group": "Servers & cloud",
+      "items": [
+        "Active Directory",
+        "Exchange",
+        "File / Print / Web servers",
+        "Microsoft 365",
+        "Teams",
+        "SharePoint",
+        "OneDrive"
+      ]
+    },
+    {
+      "group": "Virtualisation",
+      "items": [
+        "VMware vSphere",
+        "Microsoft Hyper-V",
+        "Virtual networking"
+      ]
+    },
+    {
+      "group": "ERP & MIS",
+      "items": [
+        "ERP administration",
+        "MIS reporting",
+        "Payroll integration",
+        "Business intelligence"
+      ]
+    },
+    {
+      "group": "AI & generative AI",
+      "items": [
+        "AI fundamentals",
+        "Google Gemini",
+        "Generative AI",
+        "Prompt engineering"
+      ]
+    },
+    {
+      "group": "Hardware",
+      "items": [
+        "Cisco switches / routers",
+        "Barcode & network printers",
+        "POS & handheld scanners",
+        "Plotter & cutter",
+        "Avery Dennison conveyor",
+        "Polycom",
+        "UPS / IPS"
+      ]
+    }
   ],
   "certifications": [
-    { "name": "AI Fundamentals: Foundations for Understanding AI", "issuer": "IBM", "issued": "Sep 2026", "credentialId": "8614acf3-9a75-4efd-be0d-9475ddb10399", "skills": ["Artificial Intelligence", "Prompt Engineering"] },
-    { "name": "Cybersecurity", "issuer": "Asian Development Bank (ADB)", "issued": "Sep 2026", "credentialId": "194062-178-903-8242", "skills": ["Cybersecurity"] },
-    { "name": "Generative AI for Educators with Gemini", "issuer": "Google Digital Academy (Skillshop)", "issued": "Nov 2025", "credentialId": "435082776", "skills": ["Artificial Intelligence", "Generative AI"] },
-    { "name": "Gemini Certified Educator", "issuer": "Google", "issued": "Oct 2025", "expires": "Oct 2028", "credentialId": "163981769", "skills": ["Google Gemini", "Artificial Intelligence"] }
+    {
+      "name": "AI Fundamentals: Foundations for Understanding AI",
+      "issuer": "IBM",
+      "issued": "Sep 2026",
+      "credentialId": "8614acf3-9a75-4efd-be0d-9475ddb10399",
+      "skills": [
+        "Artificial Intelligence",
+        "Prompt Engineering"
+      ]
+    },
+    {
+      "name": "Cybersecurity",
+      "issuer": "Asian Development Bank (ADB)",
+      "issued": "Sep 2026",
+      "credentialId": "194062-178-903-8242",
+      "skills": [
+        "Cybersecurity"
+      ]
+    },
+    {
+      "name": "Generative AI for Educators with Gemini",
+      "issuer": "Google Digital Academy (Skillshop)",
+      "issued": "Nov 2025",
+      "credentialId": "435082776",
+      "skills": [
+        "Artificial Intelligence",
+        "Generative AI"
+      ]
+    },
+    {
+      "name": "Gemini Certified Educator",
+      "issuer": "Google",
+      "issued": "Oct 2025",
+      "expires": "Oct 2028",
+      "credentialId": "163981769",
+      "skills": [
+        "Google Gemini",
+        "Artificial Intelligence"
+      ]
+    }
   ],
   "training": [
-    { "name": "CCNA Training", "detail": "Switching, routing, RIP, OSPF, BGP", "provider": "Knowledge Academy, Dhaka", "when": "2014, 10 months" },
-    { "name": "Linux & System Administration", "detail": "Mail, file, web, DHCP, NFS, proxy and Samba servers", "provider": "New Horizons, Dhaka", "when": "2019, 3 months" },
-    { "name": "Campus Network Design", "detail": "Server configuration, print server, security policy", "provider": "ULAB", "when": "2012, 3 months" }
+    {
+      "name": "CCNA Training",
+      "detail": "Switching, routing, RIP, OSPF, BGP",
+      "provider": "Knowledge Academy, Dhaka",
+      "when": "2014, 10 months"
+    },
+    {
+      "name": "Linux & System Administration",
+      "detail": "Mail, file, web, DHCP, NFS, proxy and Samba servers",
+      "provider": "New Horizons, Dhaka",
+      "when": "2019, 3 months"
+    },
+    {
+      "name": "Campus Network Design",
+      "detail": "Server configuration, print server, security policy",
+      "provider": "ULAB",
+      "when": "2012, 3 months"
+    }
   ],
   "education": [
-    { "degree": "B.Sc. in Electronics & Telecommunication Engineering", "school": "University of Liberal Arts Bangladesh (ULAB)", "detail": "Major in Networking", "result": "CGPA 3.00 / 4.00", "year": "2012" },
-    { "degree": "Higher Secondary Certificate, Science", "school": "Dhaka Public College", "result": "GPA 3.50 / 5.00", "year": "2007" },
-    { "degree": "Secondary School Certificate, Science", "school": "Alijan J.M. Academy", "result": "GPA 3.63 / 5.00", "year": "2005" }
+    {
+      "degree": "B.Sc. in Electronics & Telecommunication Engineering",
+      "school": "University of Liberal Arts Bangladesh (ULAB)",
+      "detail": "Major in Networking",
+      "result": "CGPA 3.00 / 4.00",
+      "year": "2012"
+    },
+    {
+      "degree": "Higher Secondary Certificate, Science",
+      "school": "Dhaka Public College",
+      "result": "GPA 3.50 / 5.00",
+      "year": "2007"
+    },
+    {
+      "degree": "Secondary School Certificate, Science",
+      "school": "Alijan J.M. Academy",
+      "result": "GPA 3.63 / 5.00",
+      "year": "2005"
+    }
   ],
   "projects": [
-    { "name": "Self-hosted media server", "description": "Personal streaming server published over HTTPS through Tailscale Funnel, with no open inbound ports.", "url": "https://github.com/bitopiit-dev/self-hosted-media-server", "tags": ["Tailscale", "Zero-trust ingress", "Self-hosting"] },
-    { "name": "This website", "description": "Full-stack portfolio: React front end on GitHub Pages, Node.js / Express API with MongoDB for the contact form and visit counter.", "url": "https://github.com/bitopiit-dev/bitopiit-dev.github.io", "tags": ["React", "Node.js", "MongoDB"] }
+    {
+      "name": "P2P Dashboard",
+      "repo": "P2P-Dashboard",
+      "description": "Peer-to-peer dashboard project built with HTML.",
+      "url": "https://github.com/bitopiit-dev/P2P-Dashboard",
+      "language": "HTML",
+      "stars": 1,
+      "tags": [
+        "Dashboard",
+        "HTML"
+      ]
+    },
+    {
+      "name": "IT Help Desk",
+      "repo": "IT-Help-Desk",
+      "description": "IT help desk application built with Kotlin.",
+      "url": "https://github.com/bitopiit-dev/IT-Help-Desk",
+      "language": "Kotlin",
+      "stars": 1,
+      "tags": [
+        "Kotlin",
+        "Support"
+      ]
+    },
+    {
+      "name": "Self-hosted media server",
+      "repo": "self-hosted-media-server",
+      "description": "Personal streaming server published over HTTPS through Tailscale Funnel, with no open inbound ports.",
+      "url": "https://github.com/bitopiit-dev/self-hosted-media-server",
+      "language": "Self-hosting",
+      "stars": 0,
+      "tags": [
+        "Tailscale",
+        "Zero-trust ingress",
+        "Self-hosting"
+      ]
+    },
+    {
+      "name": "Signage Controller",
+      "repo": "Signage-Controller",
+      "description": "Centralised Android digital signage controller for managing playlists and playback across connected TV displays.",
+      "url": "https://github.com/bitopiit-dev/Signage-Controller",
+      "language": "Dart",
+      "stars": 0,
+      "tags": [
+        "Dart",
+        "Digital signage"
+      ]
+    },
+    {
+      "name": "Production Dashboard",
+      "repo": "Production_Dash_Board",
+      "description": "Production dashboard project built with HTML.",
+      "url": "https://github.com/bitopiit-dev/Production_Dash_Board",
+      "language": "HTML",
+      "stars": 0,
+      "tags": [
+        "Dashboard",
+        "HTML"
+      ]
+    },
+    {
+      "name": "This website",
+      "repo": "bitopiit-dev.github.io",
+      "description": "Full-stack portfolio: React front end on GitHub Pages, Node.js / Express API with MongoDB for the contact form and visit counter.",
+      "url": "https://github.com/bitopiit-dev/bitopiit-dev.github.io",
+      "language": "React",
+      "stars": 0,
+      "tags": [
+        "React",
+        "Node.js",
+        "MongoDB"
+      ]
+    }
   ],
   "memberships": [
-    { "name": "Institution of Engineers Bangladesh (IEB)", "detail": "Member, ID 39838" },
-    { "name": "Society of IT Professionals (SCITP)", "detail": "Member, Chittagong" }
+    {
+      "name": "Institution of Engineers Bangladesh (IEB)",
+      "detail": "Member, ID 39838"
+    },
+    {
+      "name": "Society of IT Professionals (SCITP)",
+      "detail": "Member, Chittagong"
+    }
   ],
   "languages": [
-    { "name": "Bengali", "level": "Native" },
-    { "name": "English", "level": "Full professional" },
-    { "name": "Japanese", "level": "Elementary" }
+    {
+      "name": "Bengali",
+      "level": "Native"
+    },
+    {
+      "name": "English",
+      "level": "Full professional"
+    },
+    {
+      "name": "Japanese",
+      "level": "Elementary"
+    }
   ]
 }
