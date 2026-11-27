@@ -21,6 +21,23 @@ export default function App() {
     countVisit().then(setVisits).catch(() => setVisits(null));
   }, []);
 
+  useEffect(() => {
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return undefined;
+    const els = [...document.querySelectorAll('.h2, .panel, .case-card, .cert, .cred')];
+    els.forEach((el) => el.classList.add('reveal'));
+    const io = new IntersectionObserver(
+      (entries) => entries.forEach((e) => {
+        if (e.isIntersecting) {
+          e.target.classList.add('revealed');
+          io.unobserve(e.target);
+        }
+      }),
+      { threshold: 0.12, rootMargin: '0px 0px -40px 0px' }
+    );
+    els.forEach((el) => io.observe(el));
+    return () => io.disconnect();
+  }, []);
+
   return (
     <>
       <a className="skip" href="#main">Skip to content</a>

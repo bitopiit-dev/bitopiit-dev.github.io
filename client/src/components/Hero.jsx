@@ -72,6 +72,15 @@ export default function Hero({ p }) {
           </div>
         </div>
       </div>
+      <div className="ticker" aria-label="Core strengths">
+        <div className="ticker-track">
+          {[0, 1].map((copy) => (
+            <span className="ticker-set" key={copy} aria-hidden={copy === 1}>
+              {p.strengths.map((s) => <span className="ticker-item" key={`${copy}-${s}`}>{s}</span>)}
+            </span>
+          ))}
+        </div>
+      </div>
     </section>
   );
 }
