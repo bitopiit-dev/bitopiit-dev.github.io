@@ -1,4 +1,10 @@
-# Khondaker Arifur Rahman · Portfolio
+# Arifur Rahman · Head of IT & Digital Transformation Leader
+
+Official portfolio of **Arifur Rahman (Khondaker Arifur Rahman)**, a Head of IT / Group IT Manager candidate and digital transformation leader in Bangladesh with 12+ years in RMG IT.
+
+- Portfolio: https://bitopiit-dev.github.io/
+- LinkedIn: https://www.linkedin.com/in/arifurrahman-it
+- GitHub: https://github.com/bitopiit-dev
 
 Personal website and online CV. The front end (React + Vite) is hosted free on **GitHub Pages**; the back end (Node.js + Express + MongoDB) runs free on **Render** with a **MongoDB Atlas** database and handles the contact form and visit counter.
 
