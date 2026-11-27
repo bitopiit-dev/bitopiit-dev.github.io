@@ -1,6 +1,18 @@
 import { useState } from 'react';
 import Section from './Section.jsx';
-import { Badge } from '../icons.jsx';
+function IssuerLogo({ c }) {
+  if (c.issuer.includes('IBM')) return <span className="logo-mark logo-ibm" aria-hidden="true">IBM</span>;
+  if (c.issuer.includes('ADB')) return <span className="logo-mark logo-adb" aria-hidden="true">ADB</span>;
+  if (c.name.includes('Gemini Certified')) {
+    return (
+      <svg className="logo-mark logo-gemini" viewBox="0 0 48 48" aria-hidden="true">
+        <defs><linearGradient id="geminiGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor="#4285f4" /><stop offset=".55" stopColor="#9b72cb" /><stop offset="1" stopColor="#d96570" /></linearGradient></defs>
+        <path fill="url(#geminiGrad)" d="M24 4c1.8 10.6 7.4 16.2 18 18-10.6 1.8-16.2 7.4-18 18-1.8-10.6-7.4-16.2-18-18C16.6 20.2 22.2 14.6 24 4Z" />
+      </svg>
+    );
+  }
+  return <span className="logo-mark logo-google" aria-hidden="true">G</span>;
+}
 
 export default function Credentials({ p }) {
   const [copied, setCopied] = useState('');
@@ -20,7 +32,7 @@ export default function Credentials({ p }) {
       <div className="cert-grid">
         {p.certifications.map((c) => (
           <article className="cert" key={c.credentialId}>
-            <span className="cert-icon"><Badge /></span>
+            <span className="cert-logo"><IssuerLogo c={c} /></span>
             <h3>{c.name}</h3>
             <p className="issuer">{c.issuer}</p>
             <p className="meta">Issued {c.issued}{c.expires ? `, valid to ${c.expires}` : ''}</p>
