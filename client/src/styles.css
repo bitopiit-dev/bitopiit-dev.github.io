@@ -177,6 +177,9 @@ svg { width: 18px; height: 18px; flex: none; }
 .issuer { color: var(--soft); margin-bottom: 4px; font-weight: 500; }
 .cred { margin: 10px 0 0; font-size: .82rem; color: var(--muted); }
 .cred span { display: block; overflow-wrap: anywhere; color: var(--soft); }
+.cert-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+.verify-link, .copy-btn { display: inline-flex; align-items: center; min-height: 34px; padding: 7px 11px; border: 1px solid var(--line); border-radius: 999px; background: #fff; color: var(--blue); font: inherit; font-size: .86rem; font-weight: 700; cursor: pointer; }
+.verify-link:hover, .copy-btn:hover { border-color: var(--blue); background: var(--blue-soft); }
 .cols-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
 .list { margin: 0; }
 .list > div { padding: 12px 0; border-bottom: 1px solid var(--line); }

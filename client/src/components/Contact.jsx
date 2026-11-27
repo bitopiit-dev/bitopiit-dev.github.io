@@ -4,18 +4,38 @@ import { hasApi, sendMessage } from '../api.js';
 import { Mail, Phone, LinkedIn } from '../icons.jsx';
 
 const EMPTY = { name: '', email: '', subject: '', message: '', website: '' };
+const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+
+function validate(form) {
+  const fields = {};
+  if (form.name.trim().length < 2) fields.name = 'Enter your name.';
+  if (!EMAIL_RE.test(form.email.trim())) fields.email = 'Enter a valid email address.';
+  if (form.message.trim().length < 10) fields.message = 'Write a message of at least 10 characters.';
+  return fields;
+}
 
 export default function Contact({ contact }) {
   const [form, setForm] = useState(EMPTY);
   const [state, setState] = useState({ status: 'idle', error: '', fields: {} });
 
-  const update = (e) => setForm({ ...form, [e.target.name]: e.target.value });
+  const update = (e) => {
+    const { name, value } = e.target;
+    setForm({ ...form, [name]: value });
+    if (state.fields[name]) {
+      setState({ ...state, fields: { ...state.fields, [name]: '' } });
+    }
+  };
 
   async function submit(e) {
     e.preventDefault();
     if (!hasApi) {
       const body = `${form.message}\n\n${form.name}\n${form.email}`;
       window.location.href = `mailto:${contact.email}?subject=${encodeURIComponent(form.subject || 'Hello from your website')}&body=${encodeURIComponent(body)}`;
+      return;
+    }
+    const fields = validate(form);
+    if (Object.keys(fields).length) {
+      setState({ status: 'error', error: 'Check the highlighted fields.', fields });
       return;
     }
     setState({ status: 'sending', error: '', fields: {} });
@@ -38,7 +58,7 @@ export default function Contact({ contact }) {
     <div className="field">
       <label htmlFor={`c-${name}`}>{label}</label>
       {props.as === 'textarea'
-        ? <textarea id={`c-${name}`} name={name} rows="6" value={form[name]} onChange={update} required aria-invalid={!!f[name]} aria-describedby={f[name] ? `c-${name}-err` : undefined} />
+        ? <textarea id={`c-${name}`} name={name} rows="6" value={form[name]} onChange={update} required maxLength={props.maxLength} aria-invalid={!!f[name]} aria-describedby={f[name] ? `c-${name}-err` : undefined} />
         : <input id={`c-${name}`} name={name} value={form[name]} onChange={update} {...props} aria-invalid={!!f[name]} aria-describedby={f[name] ? `c-${name}-err` : undefined} />}
       {f[name] && <span className="field-err" id={`c-${name}-err`}>{f[name]}</span>}
     </div>
@@ -62,7 +82,7 @@ export default function Contact({ contact }) {
             {field('email', 'Email', { type: 'email', autoComplete: 'email', required: true, maxLength: 200 })}
           </div>
           {field('subject', 'Subject (optional)', { maxLength: 150 })}
-          {field('message', 'Message', { as: 'textarea' })}
+          {field('message', 'Message', { as: 'textarea', maxLength: 4000 })}
           <div className="hp" aria-hidden="true">
             <label htmlFor="c-website">Leave this empty</label>
             <input id="c-website" name="website" tabIndex="-1" autoComplete="off" value={form.website} onChange={update} />

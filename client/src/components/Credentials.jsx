@@ -1,7 +1,20 @@
+import { useState } from 'react';
 import Section from './Section.jsx';
 import { Badge } from '../icons.jsx';
 
 export default function Credentials({ p }) {
+  const [copied, setCopied] = useState('');
+
+  async function copyCredential(id) {
+    try {
+      await navigator.clipboard.writeText(id);
+      setCopied(id);
+      window.setTimeout(() => setCopied(''), 1800);
+    } catch {
+      setCopied('');
+    }
+  }
+
   return (
     <Section id="credentials" title="Certifications, training & education">
       <div className="cert-grid">
@@ -12,6 +25,12 @@ export default function Credentials({ p }) {
             <p className="issuer">{c.issuer}</p>
             <p className="meta">Issued {c.issued}{c.expires ? `, valid to ${c.expires}` : ''}</p>
             <p className="cred">Credential ID <span>{c.credentialId}</span></p>
+            <div className="cert-actions">
+              {c.verifyUrl && <a className="verify-link" href={c.verifyUrl} target="_blank" rel="noopener noreferrer">Verify credential</a>}
+              <button className="copy-btn" type="button" onClick={() => copyCredential(c.credentialId)}>
+                {copied === c.credentialId ? 'Copied' : 'Copy ID'}
+              </button>
+            </div>
           </article>
         ))}
       </div>
