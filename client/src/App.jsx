@@ -5,6 +5,7 @@ import Nav from './components/Nav.jsx';
 import Hero from './components/Hero.jsx';
 import RecruiterPanel from './components/RecruiterPanel.jsx';
 import About from './components/About.jsx';
+import ProofBadges from './components/ProofBadges.jsx';
 import Experience from './components/Experience.jsx';
 import CaseStudies from './components/CaseStudies.jsx';
 import Skills from './components/Skills.jsx';
@@ -24,7 +25,7 @@ export default function App() {
 
   useEffect(() => {
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return undefined;
-    const els = [...document.querySelectorAll('.h2, .panel, .case-card, .cert, .cred')];
+    const els = [...document.querySelectorAll('.h2, .panel, .case-card, .cert, .cred, .proof-badge')];
     els.forEach((el) => el.classList.add('reveal'));
     const io = new IntersectionObserver(
       (entries) => entries.forEach((e) => {
@@ -47,6 +48,7 @@ export default function App() {
       {recruiterMode && <RecruiterPanel p={profile} />}
       <main id="main">
         <About p={profile} />
+        <ProofBadges />
         <Experience jobs={profile.experience} />
         <CaseStudies cases={profile.caseStudies} />
         <Skills strengths={profile.strengths} groups={profile.skills} />
