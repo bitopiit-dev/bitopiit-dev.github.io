@@ -424,3 +424,25 @@ h1, h2, h3, h4 { letter-spacing: -.01em; }
   .reveal { opacity: 1; transform: none; }
   .btn.primary::after { display: none; }
 }
+
+/* Cute animated mascot */
+.mascot { position: fixed; right: 22px; bottom: 22px; z-index: 30; display: block; width: 104px; text-decoration: none; }
+.mascot:hover { text-decoration: none; }
+.mascot-svg { width: 100%; height: auto; display: block; filter: drop-shadow(0 14px 24px rgba(11,31,58,.28)); animation: mascot-bob 3.2s ease-in-out infinite; }
+@keyframes mascot-bob { 0%, 100% { transform: translateY(0) rotate(-1deg); } 50% { transform: translateY(-8px) rotate(1.5deg); } }
+.mascot-arm { transform-box: fill-box; transform-origin: 12% 88%; animation: mascot-wave 1.6s ease-in-out infinite; }
+@keyframes mascot-wave { 0%, 100% { transform: rotate(0deg); } 50% { transform: rotate(-22deg); } }
+.mascot-eye { transform-box: fill-box; transform-origin: center; animation: mascot-blink 4.4s infinite; }
+@keyframes mascot-blink { 0%, 92%, 100% { transform: scaleY(1); } 95% { transform: scaleY(.12); } }
+.mascot-antenna { animation: mascot-glow 2s ease-in-out infinite; }
+@keyframes mascot-glow { 0%, 100% { opacity: 1; } 50% { opacity: .55; } }
+.mascot-bubble { position: absolute; right: 88px; bottom: 62px; background: #fff; color: var(--navy); border: 1px solid var(--line-strong); border-radius: 14px 14px 4px 14px; padding: 7px 12px; font-size: .82rem; font-weight: 700; white-space: nowrap; box-shadow: var(--shadow); animation: mascot-bubble-pop 3.2s ease-in-out infinite; }
+@keyframes mascot-bubble-pop { 0%, 100% { transform: translateY(0) scale(1); } 50% { transform: translateY(-4px) scale(1.04); } }
+.mascot:hover .mascot-svg { animation-duration: 1.4s; }
+@media (max-width: 640px) {
+  .mascot { width: 78px; right: 14px; bottom: 14px; }
+  .mascot-bubble { right: 66px; bottom: 48px; font-size: .74rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .mascot-svg, .mascot-arm, .mascot-eye, .mascot-antenna, .mascot-bubble { animation: none; }
+}

@@ -11,6 +11,7 @@ import Skills from './components/Skills.jsx';
 import Credentials from './components/Credentials.jsx';
 import Projects from './components/Projects.jsx';
 import Contact from './components/Contact.jsx';
+import Mascot from './components/Mascot.jsx';
 
 export default function App() {
   const [visits, setVisits] = useState(null);
@@ -59,6 +60,7 @@ export default function App() {
           {visits !== null && <span>{visits.toLocaleString()} visits</span>}
         </div>
       </footer>
+      <Mascot />
     </>
   );
 }
