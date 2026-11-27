@@ -59,8 +59,8 @@ export default function Hero({ p }) {
             <a className="btn icon" href={p.contact.linkedin} target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile"><LinkedIn /></a>
             <a className="btn icon" href={p.contact.github} target="_blank" rel="noopener noreferrer" aria-label="GitHub profile"><GitHub /></a>
           </div>
-          <div className="kpi-panel" aria-label="Operations snapshot">
-            <p className="kpi-title">Operations snapshot</p>
+          <div className="kpi-panel" aria-label="Leadership proof">
+            <p className="kpi-title">Leadership proof</p>
             <div className="kpi-strip">
               {kpis.map((f) => (
                 <div className="kpi" key={f.label}>

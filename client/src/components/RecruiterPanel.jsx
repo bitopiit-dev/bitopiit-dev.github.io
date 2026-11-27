@@ -5,7 +5,7 @@ export default function RecruiterPanel({ p }) {
   const proof = p.facts.filter((f) =>
     ['years in enterprise IT', 'departments trained on ERP', 'downtime during large-scale company events', 'certifications since 2025'].includes(f.label)
   );
-  const scope = ['ERP administration', 'IT infrastructure strategy', 'Cybersecurity & ISMS', 'Budget & vendor management', 'Team leadership & training'];
+  const scope = ['Enterprise IT strategy', 'ERP transformation & adoption', 'Infrastructure, cloud & Microsoft 365', 'Cybersecurity & ISMS', 'Applied AI & automation', 'Budget, vendors & team leadership'];
 
   return (
     <section className="recruiter-panel" aria-label="Recruiter summary">
