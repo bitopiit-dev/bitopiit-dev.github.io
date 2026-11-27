@@ -18,6 +18,8 @@
   ],
   "facts": [
     { "value": "12+", "label": "years in enterprise IT" },
+    { "value": "4", "label": "departments trained on ERP" },
+    { "value": "0", "label": "downtime during large-scale company events" },
     { "value": "5", "label": "employers since 2013" },
     { "value": "4", "label": "certifications since 2025" }
   ],
@@ -129,6 +131,44 @@
       "points": [
         "Six-month internship covering telecom infrastructure, switching systems and network operations."
       ]
+    }
+  ],
+  "caseStudies": [
+    {
+      "title": "ERP optimisation and user adoption",
+      "context": "Deputy Manager, Enterprise Systems & IT Operations Leader · Baridhi Garments Limited (Bitopi Group)",
+      "challenge": "ERP processes and reporting needed stronger consistency across manufacturing operations, with manual work and delays affecting day-to-day execution.",
+      "actions": [
+        "Optimised ERP processes for garment manufacturing operations.",
+        "Led ERP training and change management across Production, HR, Accounts and Commercial.",
+        "Introduced SOPs to improve ticket handling and reporting discipline."
+      ],
+      "outcome": "Reduced manual work and operational delays while improving ERP adoption and management reporting accuracy.",
+      "tags": ["ERP", "Change management", "Reporting"]
+    },
+    {
+      "title": "Multi-site infrastructure and security",
+      "context": "Assistant Manager, ERP & Information Technology · Baridhi Garments Limited (Bitopi Group)",
+      "challenge": "Head office and multiple factory locations needed dependable connectivity, identity services and stronger security controls.",
+      "actions": [
+        "Built LAN/WAN/VPN infrastructure across head office and factory locations.",
+        "Led ISMS assessments, vulnerability scanning and firewall implementation.",
+        "Integrated Microsoft 365, Exchange and Active Directory for communication and access control."
+      ],
+      "outcome": "Strengthened secure, scalable IT operations across manufacturing locations.",
+      "tags": ["Networking", "ISMS", "Microsoft 365"]
+    },
+    {
+      "title": "Factory systems continuity",
+      "context": "ERP & IT operations · Bitopi Group manufacturing units",
+      "challenge": "Production depends on ERP, servers, networks and factory systems such as CCTV, RFID, access control and IP-PABX staying available.",
+      "actions": [
+        "Supervised servers, networks, backups and security policies across manufacturing units.",
+        "Managed CCTV, RFID, face recognition, access control and IP-PABX systems.",
+        "Maintained backups, monitoring and preventive maintenance for continuity."
+      ],
+      "outcome": "Kept IT and systems at zero downtime during large-scale company events and operations.",
+      "tags": ["Business continuity", "Factory systems", "Infrastructure"]
     }
   ],
   "skills": [

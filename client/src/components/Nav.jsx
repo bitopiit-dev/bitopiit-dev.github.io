@@ -4,6 +4,7 @@ import { Menu, Close } from '../icons.jsx';
 const LINKS = [
   ['about', 'About'],
   ['experience', 'Experience'],
+  ['case-studies', 'Case studies'],
   ['skills', 'Skills'],
   ['credentials', 'Credentials'],
   ['projects', 'Projects'],

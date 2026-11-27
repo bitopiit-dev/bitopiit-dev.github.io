@@ -151,6 +151,17 @@ svg { width: 18px; height: 18px; flex: none; }
 .wins .ticks li::before { background: var(--blue); }
 .more { margin-left: 38px; }
 
+/* Case studies */
+.case-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; }
+.case-card { display: flex; flex-direction: column; gap: 14px; padding: 24px; border: 1px solid var(--line); border-radius: 18px; background: var(--surface); box-shadow: var(--shadow); }
+.case-context { color: var(--blue); font-size: .82rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; margin: 0; }
+.case-card h3 { font-size: 1.18rem; line-height: 1.3; }
+.case-block h4, .case-outcome h4 { font-size: .92rem; margin-bottom: 6px; }
+.case-block p { color: var(--soft); margin: 0; }
+.case-outcome { padding: 14px 16px; border: 1px solid #cfe0f5; border-radius: 14px; background: #f3f8ff; }
+.case-outcome p { color: var(--soft); margin: 0; }
+.case-card .tags { margin-top: auto; }
+
 /* Skills */
 .chips { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; margin: 0; padding: 0; }
 .chips li { font-size: .9rem; padding: 6px 11px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface-3); color: var(--soft); }

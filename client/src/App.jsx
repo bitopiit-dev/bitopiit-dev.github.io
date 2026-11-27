@@ -5,6 +5,7 @@ import Nav from './components/Nav.jsx';
 import Hero from './components/Hero.jsx';
 import About from './components/About.jsx';
 import Experience from './components/Experience.jsx';
+import CaseStudies from './components/CaseStudies.jsx';
 import Skills from './components/Skills.jsx';
 import Credentials from './components/Credentials.jsx';
 import Projects from './components/Projects.jsx';
@@ -26,6 +27,7 @@ export default function App() {
       <main id="main">
         <About p={profile} />
         <Experience jobs={profile.experience} />
+        <CaseStudies cases={profile.caseStudies} />
         <Skills strengths={profile.strengths} groups={profile.skills} />
         <Credentials p={profile} />
         <Projects projects={profile.projects} />
