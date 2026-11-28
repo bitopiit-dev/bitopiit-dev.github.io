@@ -3,6 +3,7 @@ import { Menu, Close } from '../icons.jsx';
 
 const LINKS = [
   ['about', 'About'],
+  ['leadership', 'Leadership'],
   ['experience', 'Experience'],
   ['case-studies', 'Case studies'],
   ['skills', 'Skills'],

@@ -6,6 +6,7 @@ import Hero from './components/Hero.jsx';
 import RecruiterPanel from './components/RecruiterPanel.jsx';
 import About from './components/About.jsx';
 import ProofBadges from './components/ProofBadges.jsx';
+import ITLeadership from './components/ITLeadership.jsx';
 import Experience from './components/Experience.jsx';
 import CaseStudies from './components/CaseStudies.jsx';
 import Skills from './components/Skills.jsx';
@@ -49,6 +50,7 @@ export default function App() {
       <main id="main">
         <About p={profile} />
         <ProofBadges />
+        <ITLeadership leadership={profile.leadership} />
         <Experience jobs={profile.experience} />
         <CaseStudies cases={profile.caseStudies} />
         <Skills strengths={profile.strengths} groups={profile.skills} />

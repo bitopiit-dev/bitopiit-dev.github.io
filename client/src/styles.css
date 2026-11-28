@@ -608,3 +608,38 @@ body::after {
 @media print {
   body::before, body::after, .hero::after { display: none; }
 }
+
+/* IT Department Leadership — tech-company operating model */
+.leadership-board { position: relative; overflow: hidden; padding: 32px; border-radius: 30px; border: 1px solid rgba(232,207,159,.5); background: radial-gradient(circle at 8% 0%, rgba(56,189,248,.22), transparent 34%), radial-gradient(circle at 96% 6%, rgba(232,207,159,.30), transparent 32%), linear-gradient(150deg, #071830, #0b1f3a 54%, #12325c); box-shadow: 0 30px 76px rgba(11,31,58,.30); }
+.leadership-board::before { content: ""; position: absolute; inset: 0; background-image: linear-gradient(rgba(255,255,255,.05) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.05) 1px, transparent 1px); background-size: 54px 54px; pointer-events: none; }
+.leadership-board > * { position: relative; z-index: 1; }
+.leadership-head { max-width: 780px; margin-bottom: 24px; }
+.leadership-eyebrow { color: #e8cf9f; font-size: .8rem; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; margin: 0 0 8px; }
+.leadership-headline { color: #fff; font-family: var(--display); font-size: clamp(1.35rem, 2.6vw, 1.8rem); line-height: 1.35; margin: 0; }
+.pillar-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.pillar-card { padding: 20px; border-radius: 20px; background: rgba(255,255,255,.07); border: 1px solid rgba(232,207,159,.30); box-shadow: inset 0 1px 0 rgba(255,255,255,.10); backdrop-filter: blur(8px); transition: transform .3s ease, background .3s ease; }
+.pillar-card:hover { transform: translateY(-4px); background: rgba(255,255,255,.11); }
+.pillar-mark { display: inline-grid; place-items: center; min-width: 52px; height: 34px; padding: 0 10px; border-radius: 999px; background: linear-gradient(120deg, #e8cf9f, #38bdf8); color: #0b1f3a; font-weight: 900; font-size: .78rem; letter-spacing: .08em; margin-bottom: 12px; }
+.pillar-card h3 { color: #fff; font-size: 1.02rem; margin: 0 0 7px; }
+.pillar-card p { color: #dbeafe; font-size: .9rem; line-height: 1.5; margin: 0; }
+.roadmap { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; margin: 26px 0 6px; border: 1px solid rgba(232,207,159,.30); border-radius: 20px; overflow: hidden; background: rgba(255,255,255,.05); }
+.roadmap-step { padding: 18px; border-right: 1px solid rgba(232,207,159,.22); }
+.roadmap-step:last-child { border-right: 0; }
+.roadmap-num { display: block; color: #38bdf8; font-family: var(--display); font-weight: 800; font-size: 1.3rem; margin-bottom: 4px; }
+.roadmap-step strong { color: #fff; display: block; margin-bottom: 5px; }
+.roadmap-step p { color: #cbd8ea; font-size: .86rem; line-height: 1.45; margin: 0; }
+.systems-title { color: #fff; font-size: 1.15rem; margin: 26px 0 14px; }
+.systems-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+.system-card { display: block; padding: 18px; border-radius: 20px; background: linear-gradient(160deg, rgba(255,255,255,.96), rgba(247,240,223,.92)); border: 1px solid rgba(232,207,159,.65); box-shadow: 0 16px 36px rgba(0,0,0,.22); transition: transform .3s ease, box-shadow .3s ease; }
+.system-card:hover { transform: translateY(-5px); text-decoration: none; box-shadow: 0 24px 48px rgba(0,0,0,.28); }
+.system-metric { display: inline-block; color: #8a6d3b; font-size: .74rem; font-weight: 900; letter-spacing: .10em; text-transform: uppercase; margin-bottom: 8px; }
+.system-card strong { display: flex; align-items: center; gap: 6px; color: #0b1f3a; font-size: 1rem; margin-bottom: 7px; }
+.system-card p { color: #3f526d; font-size: .88rem; line-height: 1.5; margin: 0; }
+.builder-strip { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 22px; }
+.builder-item { padding: 16px 18px; border-radius: 18px; background: rgba(56,189,248,.10); border: 1px solid rgba(56,189,248,.32); }
+.builder-item strong { display: block; color: #fff; font-family: var(--display); font-size: 1.7rem; line-height: 1.1; }
+.builder-item span { color: #dbeafe; font-size: .86rem; line-height: 1.4; }
+@media (max-width: 1020px) { .pillar-grid { grid-template-columns: repeat(2, 1fr); } .systems-grid { grid-template-columns: repeat(2, 1fr); } .roadmap { grid-template-columns: repeat(2, 1fr); } .roadmap-step { border-bottom: 1px solid rgba(232,207,159,.22); } }
+@media (max-width: 620px) { .leadership-board { padding: 20px; border-radius: 24px; } .pillar-grid, .systems-grid, .roadmap, .builder-strip { grid-template-columns: 1fr; } .roadmap-step { border-right: 0; } }
+
+@media (max-width: 1180px) { .brand-name { display: none; } .recruiter-toggle { white-space: nowrap; } }

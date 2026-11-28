@@ -338,6 +338,12 @@
   ],
   "training": [
     {
+      "name": "Microsoft Azure Administrator Training",
+      "detail": "Azure administration, cloud operations and governance fundamentals",
+      "provider": "Microsoft Azure",
+      "when": "2022"
+    },
+    {
       "name": "CCNA Training",
       "detail": "Switching, routing, RIP, OSPF, BGP",
       "provider": "Knowledge Academy, Dhaka",
@@ -425,9 +431,21 @@
       ]
     },
     {
+      "name": "IE Line Balancer",
+      "repo": "IE-Line-Balancer",
+      "description": "Operation-ready IE line-balancing system for a 36-line sewing floor: floor board, line balancing, hourly production, DHU and reports.",
+      "url": "https://github.com/bitopiit-dev/IE-Line-Balancer",
+      "language": "HTML",
+      "stars": 0,
+      "tags": [
+        "Factory",
+        "IE"
+      ]
+    },
+    {
       "name": "Production Dashboard",
       "repo": "Production_Dash_Board",
-      "description": "Production dashboard project built with HTML.",
+      "description": "Live smart line production dashboard used by 3,800+ garments factory users, with production KPIs, efficiency and DHU quality monitoring.",
       "url": "https://github.com/bitopiit-dev/Production_Dash_Board",
       "language": "HTML",
       "stars": 0,
@@ -447,6 +465,18 @@
         "React",
         "Node.js",
         "MongoDB"
+      ]
+    },
+    {
+      "name": "Cricket Score Board",
+      "repo": "Cricket_Score_Board",
+      "description": "Ball-by-ball cricket scoring PWA installed and used by 2,000+ people, with live dashboard, points table and TV mode.",
+      "url": "https://github.com/bitopiit-dev/Cricket_Score_Board",
+      "language": "TypeScript",
+      "stars": 1,
+      "tags": [
+        "PWA",
+        "TypeScript"
       ]
     }
   ],
@@ -473,5 +503,103 @@
       "name": "Japanese",
       "level": "Elementary"
     }
-  ]
+  ],
+  "leadership": {
+    "eyebrow": "IT Department Leadership",
+    "headline": "Running IT like a technology company: strategy, systems, security and service under one operating model.",
+    "pillars": [
+      {
+        "mark": "STR",
+        "title": "Strategy & Governance",
+        "detail": "IT roadmap, budget, vendors and decision-making aligned with business growth."
+      },
+      {
+        "mark": "ERP",
+        "title": "ERP & Business Systems",
+        "detail": "ERP administration, MIS reporting and user adoption across departments."
+      },
+      {
+        "mark": "INF",
+        "title": "Infrastructure & Cloud",
+        "detail": "Multi-site networks, servers, Microsoft 365, Active Directory, VMware and Hyper-V."
+      },
+      {
+        "mark": "SEC",
+        "title": "Cybersecurity & ISMS",
+        "detail": "Risk assessment, firewall and vulnerability management, secure identity and continuity."
+      },
+      {
+        "mark": "OPS",
+        "title": "Service Excellence",
+        "detail": "Reliable factory systems, help-desk discipline and zero-downtime event operations."
+      },
+      {
+        "mark": "AI",
+        "title": "Data, Automation & AI",
+        "detail": "Dashboards, automation and applied AI that turn operations data into decisions."
+      }
+    ],
+    "roadmap": [
+      {
+        "step": "01",
+        "title": "Assess",
+        "detail": "Audit systems, risks, users and business priorities."
+      },
+      {
+        "step": "02",
+        "title": "Stabilise",
+        "detail": "Fix reliability, security and support foundations first."
+      },
+      {
+        "step": "03",
+        "title": "Transform",
+        "detail": "Modernise ERP, infrastructure, cloud and digital workflows."
+      },
+      {
+        "step": "04",
+        "title": "Optimise",
+        "detail": "Measure, automate and improve service every quarter."
+      }
+    ],
+    "systems": [
+      {
+        "name": "Production Dashboard",
+        "metric": "3,800+ factory users",
+        "detail": "Live smart line production dashboard with hourly targets, efficiency and DHU quality monitoring.",
+        "url": "https://github.com/bitopiit-dev/Production_Dash_Board"
+      },
+      {
+        "name": "IE Line Balancer",
+        "metric": "36-line ready",
+        "detail": "Industrial engineering line-balancing system with floor board, hourly production, DHU and reports.",
+        "url": "https://github.com/bitopiit-dev/IE-Line-Balancer"
+      },
+      {
+        "name": "Cricket Score Board",
+        "metric": "2,000+ users",
+        "detail": "Ball-by-ball cricket scoring app with live dashboard, points table, fixtures and TV mode.",
+        "url": "https://bitopiit-dev.github.io/Cricket_Score_Board/"
+      },
+      {
+        "name": "IT Help Desk",
+        "metric": "Service operations",
+        "detail": "Kotlin help-desk app built to support structured IT service delivery.",
+        "url": "https://github.com/bitopiit-dev/IT-Help-Desk"
+      }
+    ],
+    "builder": [
+      {
+        "value": "250+",
+        "label": "high-config PCs built as a PC builder & freelancer"
+      },
+      {
+        "value": "2022",
+        "label": "Microsoft Azure Administrator training completed"
+      },
+      {
+        "value": "12+",
+        "label": "years leading enterprise IT in Bangladesh RMG"
+      }
+    ]
+  }
 }
