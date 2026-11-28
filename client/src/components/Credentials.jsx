@@ -60,7 +60,7 @@ export default function Credentials({ p }) {
           <h3>Education</h3>
           <dl className="list">
             {p.education.map((e) => (
-              <div key={e.degree}><dt>{e.degree}</dt><dd>{e.school}{e.detail ? `, ${e.detail.toLowerCase()}` : ''}</dd><dd className="meta">{e.result}, {e.year}</dd></div>
+              <div key={e.degree}><dt>{e.degree}</dt><dd>{e.school}{e.detail ? `, ${e.detail.toLowerCase()}` : ''}</dd><dd className="meta">{e.result ? `${e.result}, ` : ''}{e.year}</dd></div>
             ))}
           </dl>
         </div>
