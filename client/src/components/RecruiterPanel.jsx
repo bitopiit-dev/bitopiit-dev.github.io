@@ -20,7 +20,7 @@ export default function RecruiterPanel({ p }) {
             </ul>
             <div className="actions">
               <a className="btn primary" href="#contact"><Mail />Discuss a role</a>
-              <a className="btn" href={`${base}cv/Khondaker_Arifur_Rahman_CV_Dark.pdf`} download><Download />Download CV</a>
+              <a className="btn" href={`${base}cv/Khondaker_Arifur_Rahman_CV.pdf`} download><Download />Download CV</a>
             </div>
           </div>
           <div className="recruiter-proof">
